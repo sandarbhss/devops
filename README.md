@@ -1,0 +1,2 @@
+# devops
+all lecture commands
